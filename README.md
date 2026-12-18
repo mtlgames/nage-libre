@@ -10,6 +10,15 @@ This repository holds no game data you can play; you need your own unheadered du
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-dialogue.png" alt="Dialogue" width="49%">
+  <img src="docs/screenshots/02-menu.png" alt="Menu" width="49%">
+  <img src="docs/screenshots/03-battle.png" alt="Battle" width="49%">
+  <img src="docs/screenshots/04-field.png" alt="Field" width="49%">
+</p>
+
 ## What is translated
 - All story text: 2257 dialogue and narration entries in 333 scenes, plus the opening and the ending.
 - System text: battle messages, names, clubs, birthstones, prompts and menus.
